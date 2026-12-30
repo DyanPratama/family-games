@@ -1,4 +1,4 @@
-const V='family-690f5c4dd4b5';
+const V='family-07f367b8dfff';
 const FILES=['./','style.css','game.js','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('family-')&&n!==V).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
