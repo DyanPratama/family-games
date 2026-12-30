@@ -17,10 +17,10 @@ p{margin:0;text-align:center}
 #home{justify-content:space-between}
 #home header{pointer-events:none;padding:6px 56px 0}
 #dock{width:100%;max-width:560px;display:grid;gap:12px}
-#tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 #tiles button{display:grid;justify-items:center;gap:2px;padding:7px 4px;line-height:1.1;font-weight:800;font-size:15px;border-radius:22px}
 #tiles canvas{width:52px;height:52px}
-#tiles button:nth-child(1){background:var(--sun)}#tiles button:nth-child(2){background:#9fdcf7}#tiles button:nth-child(3){background:#ff9d8f}#tiles button:nth-child(4){background:#b9ec7a}#tiles button:nth-child(5){background:#ffc48a}#tiles button:nth-child(6){background:#d5c4ff}
+#tiles button:nth-child(1){background:var(--sun)}#tiles button:nth-child(2){background:#9fdcf7}#tiles button:nth-child(3){background:#ff9d8f}#tiles button:nth-child(4){background:#b9ec7a}#tiles button:nth-child(5){background:#ffc48a}#tiles button:nth-child(6){background:#d5c4ff}#tiles button:nth-child(7){background:#a9dfb0}#tiles button:nth-child(8){background:#fffdf5}
 #bar{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:calc(12px + env(safe-area-inset-left,0px));right:calc(12px + env(safe-area-inset-right,0px));display:flex;gap:10px;align-items:center;justify-content:space-between;pointer-events:none}
 #bar button{pointer-events:auto;width:52px;height:52px;padding:12px;flex:none}
 #sound{margin-left:auto}
@@ -61,11 +61,14 @@ p{margin:0;text-align:center}
 #ngPick .no{opacity:.35}#ngPick .yes{background:#b9ec7a}
 #ngRec.on{background:var(--coral);color:#fff}
 .note{font-size:15px}
-#ramen{justify-content:flex-end}
-#food{width:100%;max-width:560px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-#food button{padding:5px 2px;display:grid;justify-items:center;font-size:14px;line-height:1.1;border-radius:20px}
-#food button{background:#fff3d6}
-#food canvas{width:46px;height:46px}
+#ramen,#feed{justify-content:flex-end}
+.tray{width:100%;max-width:560px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tray button{padding:5px 2px;display:grid;justify-items:center;font-size:14px;line-height:1.1;border-radius:20px}
+.tray button{background:#fff3d6}
+.tray canvas{width:46px;height:46px}
+#tray{grid-template-columns:repeat(3,minmax(0,1fr));max-width:420px;gap:12px}
+#tray button{font-size:18px;padding:10px 4px}
+#tray canvas{width:72px;height:72px}
 #toyLook{width:240px;height:130px;max-width:100%;justify-self:center}
 #edit .card{gap:12px;padding:16px}
 #edit label,#edit b{display:block;font-size:15px}
@@ -78,4 +81,4 @@ p{margin:0;text-align:center}
 .chips [aria-pressed=true]{background:var(--sun)}
 #done,#toyGo{position:sticky;bottom:0}
 @media(max-height:600px){#home header p{display:none}h1{font-size:30px}}
-@media(max-height:500px){#ngaji .card{max-width:640px}#ngBig{font-size:72px;min-height:0}#ngPick{grid-template-columns:repeat(4,minmax(0,1fr))}#ngPick button{font-size:48px;min-height:84px}#home header p{display:none}#tiles{grid-template-columns:repeat(6,minmax(0,1fr))}#tiles button{padding:4px 2px;font-size:14px}#tiles canvas{width:36px;height:36px}#food{grid-template-columns:repeat(8,minmax(0,1fr))}#food canvas{width:34px;height:34px}#dock{max-width:760px;gap:8px}h1{font-size:32px}}
+@media(max-height:500px){#ngaji .card{max-width:640px}#ngBig{font-size:72px;min-height:0}#ngPick{grid-template-columns:repeat(4,minmax(0,1fr))}#ngPick button{font-size:48px;min-height:84px}#home header p{display:none}#tiles{grid-template-columns:repeat(8,minmax(0,1fr))}#tiles button{padding:4px 2px;font-size:14px}#tiles canvas{width:36px;height:36px}.tray{grid-template-columns:repeat(8,minmax(0,1fr))}.tray canvas{width:34px;height:34px}#dock{max-width:760px;gap:8px}h1{font-size:32px}#tray{grid-template-columns:repeat(3,minmax(0,1fr))}#tray button{font-size:15px;padding:4px 2px}#tray canvas{width:44px;height:44px}}
