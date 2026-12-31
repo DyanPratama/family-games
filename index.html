@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Our family games</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
@@ -25,8 +26,8 @@
     <div id="tiles">
       <button id="goRun"><canvas data-pic="run"></canvas>Run home</button>
       <button id="goDrive"><canvas data-pic="drive"></canvas>Red car</button>
-      <button id="goMemory"><canvas data-pic="memory"></canvas>Find pairs</button>
-      <button id="goSeek"><canvas data-pic="seek"></canvas>Hide and seek</button>
+      <button id="goSalon"><canvas data-pic="salon"></canvas>Dress up</button>
+      <button id="goStory"><canvas data-pic="story"></canvas>Our morning</button>
       <button id="goRamen"><canvas data-pic="ramen"></canvas>Ramen shop</button>
       <button id="goToy"><canvas data-pic="toy"></canvas>Toy cars</button>
       <button id="goUncle"><canvas data-pic="uncle"></canvas>Zombie Uncle</button>
@@ -40,7 +41,13 @@
   <div class="card"><h2 id="pickTitle"></h2><div class="four" id="pickList"></div><p id="pickHelp"></p></div>
 </section>
 
-<section class="screen" id="memory" hidden><div id="cards"></div></section>
+<section class="screen" id="story" hidden><div id="tale"><p id="line" role="status"></p><div class="tray" id="picks"></div></div></section>
+
+<section class="screen" id="salon" hidden>
+  <div id="vanity"><div class="chips" id="steps"></div><div class="tray" id="looks"></div><div class="sw" id="looksC"></div>
+    <div class="two"><button id="slAny">Surprise me!</button><button class="main" id="slNext"></button></div></div>
+  <div class="two" id="after" hidden><button id="slMore">Change the look</button><button class="main" id="slNew">Someone else</button></div>
+</section>
 
 <section class="screen" id="ramen" hidden><div id="food" class="tray"></div></section>
 
@@ -58,7 +65,7 @@
   <div class="card">
     <div id="ngAll"><h2>Ngaji</h2><p>Tap a letter to hear it</p><div id="ngGrid" dir="rtl"></div><button class="main" id="ngPlay">Play: find the letter</button></div>
     <div id="ngOne" hidden>
-      <button id="ngBig" lang="ar" dir="rtl"></button><p id="ngLatin"></p><p class="note" id="ngNote" role="status"></p>
+      <button id="ngBig" translate="no" lang="ar" dir="rtl"></button><p id="ngLatin"></p><p class="note" id="ngNote" role="status"></p>
       <div class="two"><button id="ngPrev">Before</button><button class="main" id="ngNext">Next</button></div>
       <div class="two"><button id="ngRec">Record voice</button><button id="ngDel">Erase voice</button></div>
       <button id="ngBack">All letters</button>

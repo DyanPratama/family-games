@@ -37,13 +37,21 @@ p{margin:0;text-align:center}
 .row button{flex:1 1 auto}
 #stars{display:flex;justify-content:center;gap:8px}
 #stars svg{width:64px;height:64px;fill:#e4dfd0}#stars .on{fill:var(--sun);stroke:#d99a00;stroke-width:1}
-#memory{justify-content:center;padding-top:calc(76px + env(safe-area-inset-top,0px))}
-#cards{display:grid;gap:10px}
-#cards button{padding:0;display:grid;place-items:center;border-radius:20px;background:var(--coral);border:5px solid var(--paper)}
-#cards canvas{width:100%;height:100%;visibility:hidden}
-#cards button:not(.up){background:radial-gradient(circle,var(--sun) 0 18%,transparent 19%),var(--coral)}
-#cards .up{background:#dff3fc}#cards .up canvas{visibility:visible}
-#cards .ok{background:#d6f5a8}
+#salon,#story{justify-content:flex-end}
+#tale{width:100%;max-width:520px;background:var(--paper);border-radius:24px;padding:12px 14px;display:grid;gap:10px;box-shadow:0 6px 0 #24324f38}
+#line{font-size:19px;font-weight:800;line-height:1.25;text-wrap:balance}
+#picks{max-width:none;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+#picks button{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:15px;font-weight:800;background:#ffe9a8;padding:5px 2px 7px}#picks canvas{width:60px;height:50px}#picks button:disabled{opacity:.35}
+#vanity{width:100%;max-width:440px;background:var(--paper);border-radius:26px;padding:10px;display:grid;gap:8px;box-shadow:0 6px 0 #24324f38}
+#vanity .chips{flex-wrap:nowrap}#vanity .chips button{flex:1;padding:4px;min-height:40px}
+#looks{gap:6px;grid-template-columns:repeat(3,minmax(0,1fr))}#looks.many{grid-template-columns:repeat(4,minmax(0,1fr))}
+#looks button{min-height:0;padding:4px 2px 7px;font-size:14px;background:#ffe6ef;box-shadow:none}
+#looks canvas{width:64px;height:54px}#looks.many canvas{width:44px;height:44px}
+#looksC{justify-content:center}#looksC button{width:40px;height:40px}
+#vanity .two button,#after button{padding:6px 8px}
+#looks [aria-pressed=true],#vanity .chips [aria-pressed=true]{outline-width:3px;outline-offset:-3px}
+#slAny{background:#d5c4ff}
+#after{width:100%;max-width:440px}
 #ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 #ways button{display:grid;justify-items:center;gap:4px;padding:10px 6px;background:#dff3fc;line-height:1.1;border-radius:22px}
 #ways canvas{width:120px;height:64px;max-width:100%}
@@ -81,4 +89,6 @@ p{margin:0;text-align:center}
 .chips [aria-pressed=true]{background:var(--sun)}
 #done,#toyGo{position:sticky;bottom:0}
 @media(max-height:600px){#home header p{display:none}h1{font-size:30px}}
-@media(max-height:500px){#ngaji .card{max-width:640px}#ngBig{font-size:72px;min-height:0}#ngPick{grid-template-columns:repeat(4,minmax(0,1fr))}#ngPick button{font-size:48px;min-height:84px}#home header p{display:none}#tiles{grid-template-columns:repeat(8,minmax(0,1fr))}#tiles button{padding:4px 2px;font-size:14px}#tiles canvas{width:36px;height:36px}.tray{grid-template-columns:repeat(8,minmax(0,1fr))}.tray canvas{width:34px;height:34px}#dock{max-width:760px;gap:8px}h1{font-size:32px}#tray{grid-template-columns:repeat(3,minmax(0,1fr))}#tray button{font-size:15px;padding:4px 2px}#tray canvas{width:44px;height:44px}}
+@media(max-width:350px){#looksC button{width:36px;height:36px}}
+@media(min-height:501px) and (max-height:640px){#vanity{gap:5px;padding:8px}#looks{gap:5px}#looks button{padding:2px 2px 5px;font-size:12px}#looks canvas,#looks.many canvas{width:44px;height:36px}#looksC button{width:32px;height:32px;min-height:0}#vanity .chips button{min-height:32px}#vanity .two button{min-height:40px;font-size:16px;padding:4px 6px}}
+@media(max-height:500px){#tale{max-width:640px;padding:8px 12px;gap:6px}#line{font-size:17px}#picks canvas{width:48px;height:34px}#picks button{min-height:0}#ngaji .card{max-width:640px}#ngBig{font-size:72px;min-height:0}#ngPick{grid-template-columns:repeat(4,minmax(0,1fr))}#ngPick button{font-size:48px;min-height:84px}#home header p{display:none}#tiles{grid-template-columns:repeat(8,minmax(0,1fr))}#tiles button{padding:4px 2px;font-size:14px}#tiles canvas{width:36px;height:36px}.tray{grid-template-columns:repeat(8,minmax(0,1fr))}.tray canvas{width:34px;height:34px}#dock{max-width:760px;gap:8px}h1{font-size:32px}#tray{grid-template-columns:repeat(3,minmax(0,1fr))}#tray button{font-size:15px;padding:4px 2px}#tray canvas{width:44px;height:44px}#vanity{align-self:flex-end;width:50%;margin-right:64px;gap:6px;padding:8px}#looks canvas,#looks.many canvas{width:44px;height:38px}#looksC button{width:34px;height:34px}#vanity .chips button{min-height:34px}#vanity .two button{min-height:40px;font-size:16px}}
